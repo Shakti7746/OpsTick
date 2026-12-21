@@ -28,3 +28,9 @@ management:
 springdoc:
   swagger-ui:
     path: /swagger-ui.html
+    
+app:
+  jwt:
+    # At least 32 characters (256-bit) for HS256; override via JWT_SECRET env var in production
+    secret: ${JWT_SECRET:opstick-dev-secret-key-change-in-production-32bytes!}
+    expiration-ms: ${JWT_EXPIRATION_MS:86400000} # 24 hours
