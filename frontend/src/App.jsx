@@ -2,6 +2,7 @@ import { BrowserRouter, Navigate, Route, Routes } from "react-router-dom";
 import LoginPage from "./pages/LoginPage";
 import RegisterPage from "./pages/RegisterPage";
 import DashboardPage from "./pages/DashboardPage";
+import BoardPage from "./pages/BoardPage";
 
 function ProtectedRoute({ children }) {
   const token = localStorage.getItem("opstick_token");
@@ -19,6 +20,14 @@ export default function App() {
           element={
             <ProtectedRoute>
               <DashboardPage />
+            </ProtectedRoute>
+          }
+        />
+        <Route
+          path="/projects/:projectId/board"
+          element={
+            <ProtectedRoute>
+              <BoardPage />
             </ProtectedRoute>
           }
         />
