@@ -1,4 +1,4 @@
-.counter {
+/* .counter {
   font-size: 16px;
   padding: 5px 10px;
   border-radius: 5px;
@@ -181,4 +181,8 @@
     right: 0;
     border-right-color: var(--border);
   }
-}
+} */
+
+
+
+/* All commented because using tailwind css for styling instead */
