@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import api from "../api/client";
+import logoImg from "../assets/opstick_logo.png";
 
 export default function RegisterPage() {
   const [fullName, setFullName] = useState("");
@@ -24,11 +25,11 @@ export default function RegisterPage() {
 
   return (
     <div className="flex min-h-screen items-center justify-center bg-slate-50 px-4">
-      <div className="w-full max-w-md rounded-2xl border border-slate-200 bg-white p-8 shadow-sm">
-        <div className="mb-6 text-center">
-          <h1 className="text-2xl font-bold tracking-tight text-slate-900">Create account</h1>
-          <p className="mt-1 text-sm text-slate-500">Get started with OpsTick in seconds</p>
-        </div>
+  <div className="w-full max-w-md rounded-2xl border border-slate-200 bg-white p-8 shadow-sm">
+    <div className="mb-6 flex flex-col items-center text-center">
+      <img src={logoImg} alt="OpsTick Logo" className="h-12 w-auto object-contain mb-3" />
+      <p className="text-sm text-slate-500">Sign in to manage your workspaces and sprints</p>
+    </div>
 
         {error && (
           <div className="mb-4 rounded-lg border border-red-200 bg-red-50 px-4 py-2.5 text-sm text-red-700">

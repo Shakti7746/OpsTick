@@ -23,3 +23,11 @@ shakti@123
   "password": "shakti@123"
 }
 
+
+
+TO start production server--
+
+docker compose -f docker-compose.prod.yml up --build -d
+docker compose -f docker-compose.prod.yml ps
+
+
