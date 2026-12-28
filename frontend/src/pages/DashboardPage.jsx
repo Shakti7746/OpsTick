@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import api from "../api/client";
+import logoImg from "../assets/opstick_logo.png";
 
 const ROLE_STYLES = {
   ADMIN: "bg-purple-100 text-purple-700",
@@ -132,19 +133,22 @@ export default function DashboardPage() {
     <div className="min-h-screen bg-slate-50 text-slate-900">
       {/* Top Navbar */}
       <header className="border-b border-slate-200 bg-white">
-        <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-4 sm:px-6">
-          <div>
-            <span className="text-xl font-bold tracking-tight text-slate-900">OpsTick</span>
-            <p className="text-xs text-slate-500">Welcome back, {user?.fullName}</p>
-          </div>
-          <button
-            onClick={handleLogout}
-            className="cursor-pointer rounded-lg border border-slate-300 bg-white px-3.5 py-1.5 text-sm font-medium text-slate-700 transition hover:bg-slate-100"
-          >
-            Logout
-          </button>
-        </div>
-      </header>
+  <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6">
+    <div className="flex items-center gap-3">
+      {/* Logo Image */}
+      <img src={logoImg} alt="OpsTick Logo" className="h-9 w-auto object-contain" />
+      <div className="border-l border-slate-200 pl-3">
+        <p className="text-xs text-slate-500 font-medium">Welcome back, {user?.fullName}</p>
+      </div>
+    </div>
+    <button
+      onClick={handleLogout}
+      className="cursor-pointer rounded-lg border border-slate-300 bg-white px-3.5 py-1.5 text-sm font-medium text-slate-700 transition hover:bg-slate-100"
+    >
+      Logout
+    </button>
+  </div>
+</header>
 
       <main className="mx-auto max-w-6xl px-4 py-8 sm:px-6">
         {error && (
